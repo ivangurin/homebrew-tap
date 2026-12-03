@@ -4,11 +4,11 @@ class Ccx < Formula
   version "0.15.0"
   on_arm do
     url "https://github.com/ivangurin/ccx/releases/download/v#{version}/ccx-mac-arm64-v#{version}.zip"
-    sha256 "677cb4c031dd7ea7f948bff0258df50dfd05d63964383f2b7e08d50799cfabb3"
+    sha256 "1c8bfe5985192f83a21c7df192c33b1a8ff062d63fdb1e98160e283b3219fc77"
   end
   on_intel do
     url "https://github.com/ivangurin/ccx/releases/download/v#{version}/ccx-mac-amd64-v#{version}.zip"
-    sha256 "e2e770022b701f6290582c2d63aba32f43515fe68f5395890d800c4931bebacc"
+    sha256 "5923a50e58a0bfdff034c1a3fe856b10f85385c45762cab9540f482357a122c8"
   end
   def install
     bin.install "ccx"
