@@ -1,14 +1,14 @@
 class Ccx < Formula
   desc "Switch Claude Code LLM providers"
   homepage "https://github.com/ivangurin/ccx"
-  version "0.17.0"
+  version "0.18.0"
   on_arm do
     url "https://github.com/ivangurin/ccx/releases/download/v#{version}/ccx-mac-arm64-v#{version}.zip"
-    sha256 "3a4ce1d3fc2060838666904e4cbf825af23eef400603d5e70bfbe2a174d6dcc7"
+    sha256 "d5369e2cf1e8113f1de2730bf47e97bc7ce2e1870c5705842e5ff607be16a037"
   end
   on_intel do
     url "https://github.com/ivangurin/ccx/releases/download/v#{version}/ccx-mac-amd64-v#{version}.zip"
-    sha256 "82a77979016ffc6ca1264fad4c81478d5afe7764c8fa4ad920cb10167a46c0b2"
+    sha256 "c18f7405790f9ab5abdecc47afb84e5ba50bee4e630bb3ef6c6f91726fca1766"
   end
   def install
     bin.install "ccx"
